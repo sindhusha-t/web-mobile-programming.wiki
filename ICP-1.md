@@ -1,5 +1,6 @@
 # ICP 1
 
+### HTML Task
 1) Show that you have WebStorm installed on your machine
 # Web storm
 ## About Web storm : 
@@ -88,9 +89,32 @@ Git Bash is comprised of two parts i.e, Git and Bash. Git is a version control s
 
 3) Take screenshots of a repository creation and put them in the documentation folder in the local repository and sync it to remote repository.
 
-Document - 
+Document - https://github.com/sindhusha-t/web-mobile-programming/blob/master/ICP-1/documentation/GitHub%20Installation.docx
 
 4) Create an html document named “index.html” and place it in the source folder. Inside the html document write a report explaining what you did during the creation of the Git repository with screenshots included as images. The page should contain paragraphs, headings, unordered list, an ordered list, at least two div & span elements, at least four block and inline elements.  The screenshots stored in documentation should be displayed as images at appropriate locations in the html file and should be clickable i.e. when you click the image, it should redirect you to the location of the image in the documentation in a new tab. The page should also include a relevant YouTube video.
 
-HTML source code
+HTML source code - https://github.com/sindhusha-t/web-mobile-programming/blob/master/ICP-1/source/index.html
 
+Steps:
+1) Using paragraphs when any text need to showed in the html page.
+2) Using headings for highlighting the text and to brief about the paragraph.
+3) Using un-ordered list for displaying the bulletin points about the GitHub
+4) Using ordered list for explaining the steps for GitHub Installation.
+5) Using two divs for dividing two different sections.
+6) Using spans for adding styles for inline elements
+7) Adding the screenshots inline and also adding links to the image to display in the new tab with only the image.
+8) For adding a video link in the static html page 
+- From the youtube   
+- right click on the video    
+- copy the embed code
+- add the embed code to the html page.
+<iframe width="853" height="480" src="https://www.youtube.com/embed/MFtsLRphqDM" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+9) Running the html page in the Google Chrome.
+
+5) Sync both local repository with the source and documentation folders with the remote repository.
+Executing the following commands to push the new/modified files in the local repository to the remote repository.
+git add .
+git commit -m "Message"
+git push
+
+### CSS Task:
