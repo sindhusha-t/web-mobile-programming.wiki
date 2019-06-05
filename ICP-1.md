@@ -104,17 +104,20 @@ Steps:
 6) Using spans for adding styles for inline elements
 7) Adding the screenshots inline and also adding links to the image to display in the new tab with only the image.
 8) For adding a video link in the static html page 
-- From the youtube   
+- Select any video from the youtube   
 - right click on the video    
 - copy the embed code
 - add the embed code to the html page.
+
 <iframe width="853" height="480" src="https://www.youtube.com/embed/MFtsLRphqDM" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
+
 9) Running the html page in the Google Chrome.
 
-5) Sync both local repository with the source and documentation folders with the remote repository.
-Executing the following commands to push the new/modified files in the local repository to the remote repository.
-git add .
-git commit -m "Message"
-git push
+5) Sync both local repository with the source and documentation folders with the remote repository.   
+Executing the following commands to push the new/modified files in the local repository to the remote repository.   
+git add .   
+git commit -m "Message"   
+git push   
 
 ### CSS Task:
