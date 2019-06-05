@@ -121,3 +121,13 @@ git commit -m "Message"
 git push   
 
 ### CSS Task:
+1) Adding notification icon, account icon at the right top corner of the google search home page.
+It is added as a list element along with the Gmail, Images, Sign-In button
+using the li tag.   
+<li><img src="umkc.jpg" width="30px" height="30px" alt='My Profile'></li>
+
+2) Adding Recently opened tabs below the google search bar.   
+Using the division element for displaying the block level.   
+I have added the same image for all the recently added tabs.   
+
+**Output Screenshots:**
