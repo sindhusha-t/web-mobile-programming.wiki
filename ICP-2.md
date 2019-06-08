@@ -39,5 +39,5 @@ Output:
 **Summary:**   
 I have learnt how to create responsive web design and how to add the html elements correctly to be adaptable for any screen size, mobile devices.
 
-###Member:
+**Member:   **
 Sindhusha Tiyyagura and Class ID:17   
