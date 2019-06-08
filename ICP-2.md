@@ -35,3 +35,9 @@ Output:
 
 **Static Image**   
 ![](https://github.com/sindhusha-t/web-mobile-programming/raw/master/ICP-2/documentation/output%20Screenshots/Task%202%20Claculator.png)
+
+**Summary:**   
+I have learnt how to create responsive web design and how to add the html elements correctly to be adaptable for any screen size, mobile devices.
+
+###Member:
+Sindhusha Tiyyagura and Class ID:17   
