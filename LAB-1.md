@@ -208,3 +208,6 @@ We got familiarized with Angular7 and how to do http request and parsing the out
 ## ix. Links:
 Source code: https://github.com/sindhusha-t/web-mobile-programming/tree/master/LAB-1/Task-3%20Google%20KS%20API/Source%20code/Search-knowledge-App      
 Documentation: https://github.com/sindhusha-t/web-mobile-programming/tree/master/LAB-1/Task-3%20Google%20KS%20API/Documentation   
+
+## Video Link:
+https://youtu.be/4IhiRIyRgGo
