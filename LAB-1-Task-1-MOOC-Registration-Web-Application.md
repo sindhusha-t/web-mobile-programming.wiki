@@ -13,7 +13,26 @@ The main objective of the web application
 5) make the page responsive web design page application   
 
 ## iii. Approaches/Methods
-1) Registration page 
+1) Added meta viewport tag for each HTML page to make the pages responsive for all the window sizes.  
+![](https://github.com/sindhusha-t/web-mobile-programming/raw/master/LAB-1/Task-1%20MOOC/Documentation/responsive%20web%20design.PNG)
+ 
+2) Written login html page with the login form along with the login, register and guest user buttons.   
+When user clicks on the login -> then user will be redirected to the home page if the credentials are correct.   
+If the credentials are wrong -> it shows the warning messages.   
+The code is written in the Javascript function inside the script tags.
+![](https://github.com/sindhusha-t/web-mobile-programming/raw/master/LAB-1/Task-1%20MOOC/Documentation/login%20form.PNG)
+![](https://github.com/sindhusha-t/web-mobile-programming/raw/master/LAB-1/Task-1%20MOOC/Documentation/login%20function.PNG)
+![](https://github.com/sindhusha-t/web-mobile-programming/raw/master/LAB-1/Task-1%20MOOC/Documentation/signup%20function.PNG)
+
+3) signup function where it checks if the username already exists with the same name or not and then store the details appropriately.
+![](https://github.com/sindhusha-t/web-mobile-programming/raw/master/LAB-1/Task-1%20MOOC/Documentation/actual%20signup%20function.PNG) 
+
+4) Showing the home page with the username who logged In and also showing the logout button and along with the side navigation with the profile details, courses, enrollment details.
+![](https://github.com/sindhusha-t/web-mobile-programming/raw/master/LAB-1/Task-1%20MOOC/Documentation/home%20html.PNG)
+![](https://github.com/sindhusha-t/web-mobile-programming/raw/master/LAB-1/Task-1%20MOOC/Documentation/nav%20bar%20switch%20case.PNG)
+![](https://github.com/sindhusha-t/web-mobile-programming/raw/master/LAB-1/Task-1%20MOOC/Documentation/display%20profile%20based%20on%20username.PNG)
+![](https://github.com/sindhusha-t/web-mobile-programming/raw/master/LAB-1/Task-1%20MOOC/Documentation/cse%20page%20description.PNG)
+![](https://github.com/sindhusha-t/web-mobile-programming/raw/master/LAB-1/Task-1%20MOOC/Documentation/recent%20enrollments.PNG)
 
 ## iv. Workflow
 1) Initially Login page of the MOOC web application will be displayed.   
