@@ -1,13 +1,13 @@
 # CSEE5590/490: Web/Mobile Programming (Summer 2019)
-LAB ASSIGNMENT    
-TEAM ID: 5   
-Team members:   
+LAB ASSIGNMENT       
+TEAM ID: 5      
+Team members:     
 Sravan Kumar Pagadala, Class ID: 12    
 Nagarjuna Kolla, Class ID: 6   
-Sushmanth Makkena, Class ID: 9
-Sindhusha Tiyyagura, Class ID: 17 
+Sushmanth Makkena, Class ID: 9    
+Sindhusha Tiyyagura, Class ID: 17    
 
-# TASK-1  ::: Developing MEAN stack application for User Authentication.
+# TASK-1  ::: Developing MEAN stack application for User Authentication.    
 
 ## i. Introduction
 1) Main page with LogIn and SignUp options.
@@ -37,7 +37,7 @@ Register/Authenticate/userprofile does the operations like {saving the details t
 3) In the client side: code is written in Angular6.    
  To give `npm install` - to install all the libraries mentioned in the package.json files.   
 Then giving `ng server --open`:- which starts listening on port number 4200.
-![](https://github.com/sindhusha-t/web-mobile-programming/raw/master/LAB-2/Task-1%20MEAN%20Authentication/Documentation/running%20server.png)
+![](https://github.com/sindhusha-t/web-mobile-programming/raw/master/LAB-2/Task-1%20MEAN%20Authentication/Documentation/running%20client.png)
 
 Created LogIn, signUp, User, UserProfile components using `ng g component name`.   
 Created Auth Service using `ng g service name`.   
